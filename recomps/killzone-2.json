@@ -1,0 +1,86 @@
+{
+  "game": "Killzone 2",
+  "console": "PlayStation 3",
+  "project": "K2XPC",
+  "page": "https://github.com/dodoflump/K2XPC",
+  "proof": "https://github.com/dodoflump/K2XPC#readme",
+  "note": "O projeto jogou a campanha da primeira missão à luta final.",
+  "needs": "a cópia de PS3, já decifrada, e as atualizações 1.28 e 1.29",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "K2XPC-" }
+    ],
+    "program": "K2XPC.exe"
+  },
+  "tuning": {
+    "file": "userdata/port_settings.txt",
+    "format": "words",
+    "options": [
+      {
+        "key": "display",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "1",
+        "choices": [
+          ["0", "janela"], ["1", "sem bordas"], ["2", "tela cheia"]
+        ]
+      },
+      {
+        "key": "resolution",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "0",
+        "choices": [
+          ["0", "a da tela"], ["720", "720p"], ["1080", "1080p"], ["1440", "1440p"], ["2160", "4K"]
+        ]
+      },
+      {
+        "key": "fps",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "0",
+        "choices": [
+          ["0", "o do monitor"], ["30", "30"], ["60", "60"], ["90", "90"], ["120", "120"], ["-1", "sem limite"]
+        ]
+      },
+      {
+        "key": "msaa",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "0",
+        "choices": [
+          ["0", "original"], ["1", "desligado"], ["2", "2x"], ["4", "4x"], ["8", "8x"]
+        ]
+      },
+      {
+        "key": "shadows",
+        "label": "Sombras",
+        "about": "Sombras mais nítidas pesam para a placa de vídeo.",
+        "default": "0",
+        "choices": [
+          ["0", "automático"], ["1024", "1024"], ["2048", "2048"], ["4096", "4096"]
+        ]
+      },
+      {
+        "key": "motion_blur",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "counter",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "quadros"], ["2", "completo"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

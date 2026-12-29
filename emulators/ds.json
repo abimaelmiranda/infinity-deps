@@ -1,0 +1,10 @@
+{
+  "name": "Nintendo DS",
+  "emulator": "melonDS",
+  "firmware": "none",
+  "origin": {"github": {"repository": "melonDS-emu/melonDS", "package": "windows-x86_64", "end": ".zip"}},
+  "program": "melonds",
+  "portable": {"folder": "portable"},
+  "args": "-f {}",
+  "games": {"files": ["nds"]}
+}

@@ -1,0 +1,63 @@
+{
+  "game": "Gran Turismo 4",
+  "console": "PlayStation 2",
+  "project": "GT4Recomp",
+  "page": "https://github.com/moesuito/gt4-staticrecomp",
+  "note": "Roda a 60 FPS com quase tudo funcionando. Não há relato de carreira completa.",
+  "needs": "a imagem do disco americano de PS2, na versão 2.00",
+  "systems": ["windows"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "-portable", "beta": true }
+    ],
+    "program": "GT4Recomp.exe"
+  },
+  "tuning": {
+    "file": "GT4Recomp/settings.toml",
+    "base": "roaming",
+    "needs_file": true,
+    "options": [
+      {
+        "section": "settings",
+        "key": "fullscreen",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "\"on\"",
+        "choices": [
+          ["\"off\"", "janela"], ["\"on\"", "tela cheia"]
+        ]
+      },
+      {
+        "section": "settings",
+        "key": "frame_rate",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "\"60\"",
+        "choices": [
+          ["\"30\"", "30"], ["\"60\"", "60"]
+        ]
+      },
+      {
+        "section": "settings",
+        "key": "vsync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "\"on\"",
+        "choices": [
+          ["\"on\"", "ligado"], ["\"fast\"", "rápido"], ["\"off\"", "desligado"]
+        ]
+      },
+      {
+        "section": "settings",
+        "key": "performance_hud",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "\"off\"",
+        "choices": [
+          ["\"off\"", "desligado"], ["\"fps\"", "quadros"], ["\"full\"", "completo"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

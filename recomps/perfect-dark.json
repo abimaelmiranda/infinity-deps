@@ -1,0 +1,85 @@
+{
+  "game": "Perfect Dark",
+  "console": "Nintendo 64",
+  "project": "Perfect Dark Port",
+  "page": "https://github.com/perfect-dark-pc-port/perfect_dark",
+  "proof": "https://github.com/perfect-dark-pc-port/perfect_dark#status",
+  "note": "O projeto diz que a campanha funciona por completo, com falhas pequenas.",
+  "needs": "o jogo em arquivo .z64, na versão americana 1.1",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "x86_64-windows" },
+      { "do": "copy", "to": "data/pd.ntsc-final.z64" }
+    ],
+    "file": ["z64"],
+    "program": "pd.x86_64.exe"
+  },
+  "tuning": {
+    "file": "pd.ini",
+    "format": "compact",
+    "options": [
+      {
+        "section": "Video",
+        "key": "DefaultFullscreen",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "1",
+        "choices": [
+          ["0", "janela"], ["1", "tela cheia"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "FramerateLimit",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "0",
+        "choices": [
+          ["0", "sem limite"], ["30", "30"], ["60", "60"], ["120", "120"], ["144", "144"], ["240", "240"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "VSync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "MSAA",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "1",
+        "choices": [
+          ["1", "desligado"], ["2", "2x"], ["4", "4x"], ["8", "8x"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "AnisotropicFilter",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "4",
+        "choices": [
+          ["0", "desligada"], ["2", "2x"], ["4", "4x"], ["8", "8x"], ["16", "16x"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "DisplayFPS",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

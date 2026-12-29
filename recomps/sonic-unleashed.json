@@ -1,0 +1,107 @@
+{
+  "game": "Sonic Unleashed",
+  "console": "Xbox 360",
+  "project": "Unleashed Recompiled",
+  "page": "https://github.com/hedge-dev/UnleashedRecomp",
+  "proof": "https://www.speedrun.com/unleashed_recompiled",
+  "note": "Há recordes da campanha feitos no próprio port, com vídeo conferido.",
+  "needs": "a cópia de Xbox 360 e a atualização do jogo",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "-Windows", "sha256": "65793fbf3bfa392703275d3a1759bea20bc3d62f3bb39b066b85e5e7fb2d5d32" }
+    ],
+    "program": "UnleashedRecomp.exe"
+  },
+  "tuning": {
+    "file": "UnleashedRecomp/config.toml",
+    "base": "roaming",
+    "options": [
+      {
+        "section": "Video",
+        "key": "Fullscreen",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "true",
+        "choices": [
+          ["false", "janela"], ["true", "tela cheia"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "ResolutionScale",
+        "label": "Escala da imagem",
+        "about": "Acima de 100% fica mais nítido e pesa mais.",
+        "default": "1.0",
+        "choices": [
+          ["0.5", "50%"], ["0.75", "75%"], ["1.0", "100%"], ["1.5", "150%"], ["2.0", "200%"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "FPS",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "60",
+        "choices": [
+          ["30", "30"], ["60", "60"], ["120", "120"], ["144", "144"], ["165", "165"], ["240", "240"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "VSync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "AntiAliasing",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "\"4x MSAA\"",
+        "choices": [
+          ["\"None\"", "desligado"], ["\"2x MSAA\"", "2x"], ["\"4x MSAA\"", "4x"], ["\"8x MSAA\"", "8x"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "ShadowResolution",
+        "label": "Sombras",
+        "about": "Sombras mais nítidas pesam para a placa de vídeo.",
+        "default": "\"4096\"",
+        "choices": [
+          ["\"Original\"", "original"],
+          ["\"1024\"", "1024"],
+          ["\"2048\"", "2048"],
+          ["\"4096\"", "4096"],
+          ["\"8192\"", "8192"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "MotionBlur",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "\"Original\"",
+        "choices": [
+          ["\"Off\"", "desligado"], ["\"Original\"", "original"], ["\"Enhanced\"", "completo"]
+        ]
+      },
+      {
+        "section": "Video",
+        "key": "ShowFPS",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

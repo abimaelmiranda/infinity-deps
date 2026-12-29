@@ -1,0 +1,170 @@
+{
+  "game": "R&C: Tools of Destruction",
+  "title": "Ratchet & Clank: Tools of Destruction",
+  "console": "PlayStation 3",
+  "project": "ratchet-tod-recomp",
+  "page": "https://github.com/Re-TeRo17/ratchet-tod-recomp",
+  "proof": "https://github.com/Re-TeRo17/ratchet-tod-recomp#status",
+  "note": "O projeto foi do começo ao fim na versão 1.3.0. Usa 24 GB e pede um processador com AVX2.",
+  "needs": "a cópia do disco europeu de PS3 (BCES00052), já decifrada",
+  "systems": [
+    "windows"
+  ],
+  "install": {
+    "steps": [
+      {
+        "do": "download",
+        "package": "win64",
+        "keep": [
+          "tod.ini"
+        ]
+      },
+      {
+        "do": "run",
+        "program": "tod_setup.exe",
+        "args": [
+          "--install",
+          "--base",
+          ".",
+          "{jogo}"
+        ],
+        "again": [
+          "--status",
+          "--base",
+          "."
+        ]
+      }
+    ],
+    "file": [
+      "iso"
+    ],
+    "folder": [
+      "PS3_GAME/USRDIR/EBOOT.BIN"
+    ],
+    "program": "tod.exe"
+  },
+  "tuning": {
+    "file": "tod.ini",
+    "options": [
+      {
+        "key": "PS3_LANG",
+        "label": "Idioma",
+        "about": "Textos e vozes do jogo, conforme o que o disco traz.",
+        "default": "english",
+        "choices": [
+          ["english", "inglês"],
+          ["portuguese", "português de Portugal"],
+          ["spanish", "espanhol"],
+          ["french", "francês"],
+          ["german", "alemão"],
+          ["italian", "italiano"]
+        ]
+      },
+      {
+        "key": "RSX_DISPLAY",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "borderless",
+        "choices": [
+          ["windowed", "janela"],
+          ["borderless", "sem bordas"],
+          ["fullscreen", "tela cheia"]
+        ]
+      },
+      {
+        "key": "RSX_SCALE",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "1.5",
+        "choices": [
+          ["1", "720p"],
+          ["1.5", "1080p"],
+          ["2", "1440p"],
+          ["3", "4K"]
+        ]
+      },
+      {
+        "key": "TOD_FPS",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "60",
+        "choices": [
+          ["30", "30"],
+          ["60", "60"],
+          ["120", "120"],
+          ["144", "144"]
+        ]
+      },
+      {
+        "key": "RSX_VSYNC",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"],
+          ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "RSX_AA",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "msaa4",
+        "choices": [
+          ["off", "desligado"],
+          ["fxaa", "FXAA"],
+          ["msaa2", "MSAA 2x"],
+          ["msaa4", "MSAA 4x"],
+          ["msaa8", "MSAA 8x"]
+        ]
+      },
+      {
+        "key": "RSX_ANISO",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "16",
+        "choices": [
+          ["1", "desligada"],
+          ["4", "4x"],
+          ["8", "8x"],
+          ["16", "16x"]
+        ]
+      },
+      {
+        "key": "RSX_SHADOW_SCALE",
+        "label": "Sombras",
+        "about": "Sombras mais nítidas pesam para a placa de vídeo.",
+        "default": "2",
+        "choices": [
+          ["1", "original"],
+          ["2", "altas"],
+          ["4", "muito altas"]
+        ]
+      },
+      {
+        "key": "TOD_ASPECT",
+        "label": "Formato da tela",
+        "about": "Escolha o mesmo formato do seu monitor.",
+        "default": "16:9",
+        "choices": [
+          ["16:9", "16:9"],
+          ["21:9", "21:9"],
+          ["32:9", "32:9"],
+          ["auto", "automático"]
+        ]
+      },
+      {
+        "key": "TOD_FPS_COUNTER",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"],
+          ["1", "ligado"],
+          ["2", "detalhado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-29"
+}

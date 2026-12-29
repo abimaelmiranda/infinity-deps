@@ -1,0 +1,84 @@
+{
+  "game": "Shadow of the Colossus",
+  "console": "PlayStation 2",
+  "project": "Awakening of Mono",
+  "page": "https://github.com/awakening-of-mono/awakening-of-mono",
+  "note": "Saiu em 25/12/2026. O código está todo refeito, mas ainda não há relato de quem tenha terminado.",
+  "needs": "a imagem do disco europeu de PS2",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "windows-x86_64" }
+    ],
+    "program": "awakening_of_mono.exe"
+  },
+  "tuning": {
+    "file": "aom_settings.ini",
+    "options": [
+      {
+        "key": "display_mode",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "window",
+        "choices": [
+          ["window", "janela"], ["fullscreen", "tela cheia"]
+        ]
+      },
+      {
+        "key": "frame_rate",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "match",
+        "choices": [
+          ["30", "30"], ["60", "60"], ["match", "o do monitor"], ["unlimited", "sem limite"]
+        ]
+      },
+      {
+        "key": "vsync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "render_scale",
+        "label": "Escala da imagem",
+        "about": "Acima de 100% fica mais nítido e pesa mais.",
+        "default": "100",
+        "choices": [
+          ["50", "50%"], ["75", "75%"], ["100", "100%"], ["150", "150%"], ["200", "200%"]
+        ]
+      },
+      {
+        "key": "antialiasing",
+        "label": "Suavizar bordas",
+        "about": "Disfarça o serrilhado. É leve, mas embaça um pouco.",
+        "default": "",
+        "choices": [
+          ["", "desligado"], ["fxaa", "FXAA"], ["smaa", "SMAA"]
+        ]
+      },
+      {
+        "key": "motion_blur",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "perf_overlay",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

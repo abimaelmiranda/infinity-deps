@@ -1,0 +1,111 @@
+{
+  "game": "The Order: 1886",
+  "console": "PlayStation 4",
+  "project": "Actually Alive",
+  "page": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+  "note": "Roda bem em boa parte da campanha, mas não há relato de ter chegado ao fim.",
+  "needs": "a cópia do seu PS4, já extraída em uma pasta",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "order1886-win-x86_64" },
+      { "do": "settings", "file": "user/order1886/settings.json", "set": { "game_dir": "{jogo}" } }
+    ],
+    "folder": ["eboot.bin", "archivemap.bin", "sce_module/libc.prx", "sce_module/libSceFios2.prx"],
+    "program": "Play The Order 1886.exe",
+    "launcher": "The Order 1886.exe"
+  },
+  "tuning": {
+    "file": "user/order1886/settings.json",
+    "format": "json",
+    "needs_file": true,
+    "options": [
+      {
+        "key": "display_mode",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "\"borderless\"",
+        "choices": [
+          ["\"windowed\"", "janela"], ["\"borderless\"", "sem bordas"], ["\"fullscreen\"", "tela cheia"]
+        ]
+      },
+      {
+        "key": "aspect_ratio",
+        "label": "Formato da tela",
+        "about": "O original tem barras pretas, como no cinema.",
+        "default": "\"original\"",
+        "choices": [
+          ["\"original\"", "original"], ["\"16:9\"", "16:9"]
+        ]
+      },
+      {
+        "key": "render_width",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "1920",
+        "choices": [
+          ["1280", "720p"], ["1920", "1080p"], ["2560", "1440p"], ["3840", "4K"]
+        ]
+      },
+      {
+        "key": "frame_rate",
+        "label": "Quadros calculados",
+        "about": "Mais quadros deixam o movimento fluido e pesam mais.",
+        "default": "30",
+        "choices": [
+          ["30", "30"], ["60", "60"], ["90", "90"], ["0", "sem limite"]
+        ]
+      },
+      {
+        "key": "vsync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      },
+      {
+        "key": "presentation_filter",
+        "label": "Ampliar a imagem",
+        "about": "Ajusta a imagem ao tamanho da tela. DLSS pede uma placa RTX.",
+        "default": "\"fsr1\"",
+        "choices": [
+          ["\"linear\"", "desligado"],
+          ["\"fsr1\"", "FSR 1"],
+          ["\"fsr3\"", "FSR 3"],
+          ["\"fsr4\"", "FSR 4"],
+          ["\"dlss\"", "DLSS"]
+        ]
+      },
+      {
+        "key": "anisotropy",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "1",
+        "choices": [
+          ["1", "desligada"], ["4", "4x"], ["8", "8x"], ["16", "16x"]
+        ]
+      },
+      {
+        "key": "motion_blur",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      },
+      {
+        "key": "show_fps",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-29"
+}

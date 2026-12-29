@@ -1,0 +1,10 @@
+{
+  "name": "Game Boy e GBA",
+  "emulator": "mGBA",
+  "firmware": "none",
+  "origin": {"github": {"repository": "mgba-emu/mgba", "package": "win64", "end": ".7z"}},
+  "program": "mgba",
+  "portable": {"file": "portable.ini"},
+  "args": "-f {}",
+  "games": {"files": ["gba", "gbc", "gb"]}
+}

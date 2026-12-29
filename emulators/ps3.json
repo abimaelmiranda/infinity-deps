@@ -1,0 +1,10 @@
+{
+  "name": "PlayStation 3",
+  "emulator": "RPCS3",
+  "firmware": "ps3",
+  "origin": {"github": {"repository": "RPCS3/rpcs3-binaries-win", "package": "win64_msvc", "end": ".7z"}},
+  "program": "rpcs3",
+  "portable": {"folder": "portable"},
+  "args": "--no-gui --fullscreen {}",
+  "games": {"folder": {"program": "USRDIR/EBOOT.BIN", "info": "PARAM.SFO"}}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "PlayStation",
+  "emulator": "DuckStation",
+  "firmware": {"bios": "bios"},
+  "origin": {"github": {"repository": "stenzek/duckstation", "package": "windows-x64-release", "end": ".zip"}},
+  "program": "duckstation-qt",
+  "portable": {"file": "portable.txt"},
+  "args": "-batch -fullscreen -- {}",
+  "games": {"files": ["cue", "chd", "pbp", "m3u", "iso"]}
+}

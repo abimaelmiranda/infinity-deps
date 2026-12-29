@@ -1,0 +1,111 @@
+{
+  "game": "Demon's Souls",
+  "console": "PlayStation 3",
+  "project": "Soulbrandt",
+  "page": "https://github.com/JonathanDC64/Soulbrandt",
+  "proof": "https://github.com/JonathanDC64/Soulbrandt#readme",
+  "note": "Uma pessoa da equipe de testes terminou o jogo. Ainda é uma versão alfa.",
+  "needs": "a cópia de PS3",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "-windows" }
+    ],
+    "program": "Soulbrandt.exe"
+  },
+  "tuning": {
+    "file": "Soulbrandt/data/settings.ini",
+    "base": "local",
+    "format": "compact",
+    "options": [
+      {
+        "key": "DES_FULLSCREEN",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "0",
+        "choices": [
+          ["0", "janela"], ["1", "sem bordas"], ["2", "tela cheia"]
+        ]
+      },
+      {
+        "key": "DES_ASPECT",
+        "label": "Formato da tela",
+        "about": "Escolha o mesmo formato do seu monitor.",
+        "default": "",
+        "choices": [
+          ["", "16:9"], ["16:10", "16:10"], ["2560:1080", "21:9"], ["32:9", "32:9"], ["auto", "o do monitor"]
+        ]
+      },
+      {
+        "key": "RSX_SCALE",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "100",
+        "choices": [
+          ["50", "360p"], ["100", "720p"], ["150", "1080p"], ["200", "1440p"], ["300", "4K"]
+        ]
+      },
+      {
+        "key": "DES_FPS",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "",
+        "choices": [
+          ["", "original"],
+          ["60", "60"],
+          ["120", "120"],
+          ["144", "144"],
+          ["165", "165"],
+          ["240", "240"],
+          ["unlocked", "sem limite"]
+        ]
+      },
+      {
+        "key": "DES_VSYNC",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "1",
+        "choices": [
+          ["1", "ligado"], ["vrr", "G-Sync ou FreeSync"], ["0", "desligado"]
+        ]
+      },
+      {
+        "key": "RSX_AA",
+        "label": "Suavizar bordas",
+        "about": "DLSS pede uma placa RTX; FSR funciona na maioria.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "FXAA"], ["2", "SMAA"], ["3", "TAA"], ["4", "FSR 3"], ["5", "DLSS"]
+        ]
+      },
+      {
+        "key": "RSX_ANISO",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "0",
+        "choices": [
+          ["0", "original"], ["4", "4x"], ["8", "8x"], ["16", "16x"]
+        ]
+      },
+      {
+        "key": "DES_MOTION_BLUR",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "original"], ["2", "completo"]
+        ]
+      },
+      {
+        "key": "DES_SKIP_INTRO",
+        "label": "Pular a abertura",
+        "about": "Vai direto para o jogo.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

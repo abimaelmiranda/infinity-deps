@@ -1,0 +1,78 @@
+{
+  "game": "inFAMOUS",
+  "console": "PlayStation 3",
+  "project": "inFamous PC",
+  "page": "https://github.com/whompay/inFAMOUSreborn",
+  "note": "Roda, mas não há relato de campanha completa. O instalador do projeto baixa o Python e o compilador da Microsoft. Mantenha a pasta sugerida.",
+  "needs": "a cópia europeia de PS3",
+  "systems": ["windows"],
+  "install": {
+    "steps": [
+      { "do": "setup", "package": "Setup", "into": "Games/inFamous PC" }
+    ],
+    "program": "inFamous.exe",
+    "args": "--play",
+    "launcher": "inFamous.exe"
+  },
+  "tuning": {
+    "file": "infamous-recomp/settings.ini",
+    "format": "compact",
+    "options": [
+      {
+        "key": "FULLSCREEN",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "0",
+        "choices": [
+          ["0", "janela"], ["1", "tela cheia"]
+        ]
+      },
+      {
+        "key": "RES_SCALE",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "1",
+        "choices": [
+          ["1", "720p"], ["1.5", "1080p"], ["2", "1440p"], ["3", "4K"]
+        ]
+      },
+      {
+        "key": "UI_FPS_CAP",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "0",
+        "choices": [
+          ["0", "sem limite"], ["30", "30"], ["40", "40"], ["50", "50"], ["60", "60"]
+        ]
+      },
+      {
+        "key": "PRESENT_VSYNC",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "SHADOWS",
+        "label": "Sombras",
+        "about": "Sombras mais nítidas pesam para a placa de vídeo.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "TEX_ANISO",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "-1",
+        "choices": [
+          ["-1", "original"], ["4", "4x"], ["8", "8x"], ["16", "16x"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

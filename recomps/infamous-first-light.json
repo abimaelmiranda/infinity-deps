@@ -1,0 +1,19 @@
+{
+  "game": "inFAMOUS First Light",
+  "title": "inFAMOUS Second Son",
+  "console": "PlayStation 4",
+  "project": "iss_pc",
+  "page": "https://github.com/HayatoG/iss_pc",
+  "proof": "https://github.com/HayatoG/iss_pc#status",
+  "note": "O projeto diz que é possível jogar até o fim, com falhas de imagem conhecidas.",
+  "needs": "a cópia do seu PS4 com a atualização 1.04",
+  "systems": ["windows", "linux"],
+  "shares": "infamous-second-son",
+  "install": {
+    "steps": [
+      { "do": "download", "package": "windows-x86_64" }
+    ],
+    "program": "inFAMOUS Second Son.exe"
+  },
+  "checked": "2026-12-28"
+}

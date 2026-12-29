@@ -1,0 +1,176 @@
+{
+  "name": "PSP",
+  "emulator": "PPSSPP",
+  "firmware": "none",
+  "origin": {"github": {"repository": "hrydgard/ppsspp", "package": "Windows-x64", "end": ".zip"}},
+  "program": "ppssppwindows",
+  "portable": "already",
+  "args": "--fullscreen {}",
+  "games": {"files": ["iso", "cso", "chd", "pbp"]},
+  "tuning": {
+    "file": "memstick/PSP/SYSTEM/ppsspp.ini",
+    "checked": "v2.0.2",
+    "writes_everything": true,
+    "source": "https://raw.githubusercontent.com/hrydgard/ppsspp/{}/Core/Config.cpp",
+    "options": [
+      {
+        "section": "Graphics",
+        "key": "InternalResolution",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "0",
+        "choices": [
+          ["0", "a da tela"],
+          ["1", "original"],
+          ["2", "2x"],
+          ["3", "3x"],
+          ["4", "4x, perto de 1080p"],
+          ["5", "5x"],
+          ["6", "6x"],
+          ["8", "8x, perto de 4K"],
+          ["10", "10x"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "TextureFiltering",
+        "label": "Suavizar texturas",
+        "about": "O automático respeita o que cada jogo pediu.",
+        "default": "1",
+        "choices": [
+          ["1", "automático"],
+          ["4", "automático, com mais qualidade"],
+          ["3", "sempre"],
+          ["2", "nunca"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "AnisotropyLevel",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "4",
+        "choices": [
+          ["4", "16x"],
+          ["3", "8x"],
+          ["2", "4x"],
+          ["1", "2x"],
+          ["0", "desligada"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "MultiSampleLevel",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"],
+          ["1", "2x"],
+          ["2", "4x"],
+          ["3", "8x"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "TexScalingLevel",
+        "label": "Ampliar texturas",
+        "about": "Redesenha as texturas maiores. Pode engasgar ao carregar.",
+        "default": "1",
+        "choices": [
+          ["1", "desligado"],
+          ["2", "2x"],
+          ["3", "3x"],
+          ["4", "4x"],
+          ["5", "5x"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "VerticalSync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "True",
+        "choices": [
+          ["False", "desligado"],
+          ["True", "ligado"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "FrameSkip",
+        "label": "Pular quadros",
+        "about": "Ajuda um PC fraco, mas o movimento perde fluidez.",
+        "default": "0",
+        "choices": [
+          ["0", "nenhum"],
+          ["1", "1"],
+          ["2", "2"],
+          ["3", "3"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "SkipBufferEffects",
+        "label": "Pular efeitos",
+        "about": "Mais rápido, mas a imagem quebra em alguns jogos.",
+        "default": "False",
+        "choices": [
+          ["False", "desligado"],
+          ["True", "ligado"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "GraphicsBackend",
+        "label": "Placa de vídeo",
+        "about": "Troque só se um jogo mostrar defeitos na imagem.",
+        "default": "3 (VULKAN)",
+        "choices": [
+          ["3 (VULKAN)", "Vulkan"],
+          ["2 (DIRECT3D11)", "Direct3D 11"],
+          ["0 (OPENGL)", "OpenGL"]
+        ]
+      },
+      {
+        "section": "CPU",
+        "key": "CPUSpeed",
+        "label": "Processador do PSP",
+        "about": "Mais rápido tira lentidão do próprio jogo, mas pode travar alguns.",
+        "default": "0",
+        "choices": [
+          ["0", "automático"],
+          ["222", "222 MHz"],
+          ["333", "333 MHz"],
+          ["444", "444 MHz"],
+          ["666", "666 MHz"]
+        ]
+      },
+      {
+        "section": "General",
+        "key": "AutoLoadSaveState",
+        "label": "Continuar de onde parou",
+        "about": "Abre o jogo no estado salvo pelo emulador, se houver um.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"],
+          ["2", "no estado mais novo"],
+          ["1", "no estado mais antigo"]
+        ]
+      },
+      {
+        "section": "Graphics",
+        "key": "iShowStatusFlags",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio emulador, no canto da tela.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"],
+          ["2", "quadros"],
+          ["4", "velocidade"],
+          ["6", "quadros e velocidade"]
+        ]
+      }
+    ]
+  }
+}

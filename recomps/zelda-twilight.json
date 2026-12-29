@@ -1,0 +1,80 @@
+{
+  "game": "Zelda: Twilight Princess",
+  "title": "The Legend of Zelda: Twilight Princess",
+  "console": "GameCube",
+  "project": "Dusklight",
+  "page": "https://github.com/TwilitRealm/dusklight",
+  "proof": "https://www.speedrun.com/dusklight",
+  "note": "Já terminado em 100% no próprio port, com vídeo conferido.",
+  "needs": "a imagem do disco de GameCube ou Wii, menos o coreano",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "win32-x86_64" }
+    ],
+    "program": "dusklight.exe"
+  },
+  "tuning": {
+    "file": "TwilitRealm/Dusklight/config.json",
+    "base": "roaming",
+    "format": "json",
+    "needs_file": true,
+    "options": [
+      {
+        "key": "video.enableFullscreen",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "false",
+        "choices": [
+          ["false", "janela"], ["true", "tela cheia"]
+        ]
+      },
+      {
+        "key": "game.internalResolutionScale",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "0",
+        "choices": [
+          ["0", "a da tela"], ["1", "original"], ["2", "2x"], ["3", "3x"], ["4", "4x"]
+        ]
+      },
+      {
+        "key": "game.enableFrameInterpolation",
+        "label": "Mais quadros",
+        "about": "Cria imagens entre as do jogo, que roda a 30.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "até o limite"], ["2", "sem limite"]
+        ]
+      },
+      {
+        "key": "video.maxFrameRate",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "240",
+        "choices": [
+          ["60", "60"], ["120", "120"], ["144", "144"], ["165", "165"], ["240", "240"]
+        ]
+      },
+      {
+        "key": "video.enableVsync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      },
+      {
+        "key": "game.enableFpsOverlay",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

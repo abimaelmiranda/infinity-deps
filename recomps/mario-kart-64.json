@@ -1,0 +1,83 @@
+{
+  "game": "Mario Kart 64",
+  "console": "Nintendo 64",
+  "project": "SpaghettiKart",
+  "page": "https://github.com/HarbourMasters/SpaghettiKart",
+  "note": "As corridas rodam bem, mas não há registro de alguém que tenha terminado todas as copas.",
+  "needs": "o jogo em arquivo, na versão americana",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "spaghetti-windows" }
+    ],
+    "program": "Spaghettify.exe"
+  },
+  "tuning": {
+    "file": "spaghettify.cfg.json",
+    "format": "json",
+    "needs_file": true,
+    "options": [
+      {
+        "section": "Window.Fullscreen",
+        "key": "Enabled",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "false",
+        "choices": [
+          ["false", "janela"], ["true", "tela cheia"]
+        ]
+      },
+      {
+        "section": "CVars",
+        "key": "gInterpolationFPS",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "30",
+        "choices": [
+          ["30", "original"], ["60", "60"], ["120", "120"], ["144", "144"], ["240", "240"]
+        ]
+      },
+      {
+        "section": "CVars",
+        "key": "gMatchRefreshRate",
+        "label": "Acompanhar o monitor",
+        "about": "Mostra tantos quadros quanto a tela aguenta.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "section": "CVars",
+        "key": "gVsyncEnabled",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "section": "CVars",
+        "key": "gInternalResolution",
+        "label": "Escala da imagem",
+        "about": "Acima de 100% fica mais nítido e pesa mais.",
+        "default": "1.0",
+        "choices": [
+          ["0.5", "50%"], ["1.0", "100%"], ["1.5", "150%"], ["2.0", "200%"]
+        ]
+      },
+      {
+        "section": "CVars",
+        "key": "gMSAAValue",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "1",
+        "choices": [
+          ["1", "desligado"], ["2", "2x"], ["4", "4x"], ["8", "8x"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

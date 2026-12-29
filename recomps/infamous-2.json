@@ -1,0 +1,131 @@
+{
+  "game": "inFAMOUS 2",
+  "console": "PlayStation 3",
+  "project": "inFAMOUS 2 Port",
+  "page": "https://github.com/SamiEnazi/infamous2-port",
+  "note": "Roda bem e recebe versão nova quase toda semana, mas não há relato de campanha completa. A instalação leva de 5 a 40 minutos, usa 16 GB e baixa mais uns 600 MB do GitHub e da Sony.",
+  "needs": "a cópia de PS3",
+  "systems": [
+    "windows",
+    "linux"
+  ],
+  "install": {
+    "steps": [
+      {
+        "do": "download",
+        "package": "Windows-full"
+      },
+      {
+        "do": "run",
+        "program": "tools/inf2.ps1",
+        "args": [
+          "install",
+          "--game",
+          "{jogo}",
+          "--json"
+        ],
+        "again": [
+          "install",
+          "--json"
+        ],
+        "problems": {
+          "not-a-game": "a cópia escolhida não é do inFAMOUS 2, está incompleta ou criptografada",
+          "game-not-supported": "esta versão do inFAMOUS 2 não é aceita pelo projeto",
+          "game-update-missing": "falta a atualização do inFAMOUS 2; a cópia digital precisa ser a versão 01.03",
+          "license-needed": "a cópia digital precisa da licença; use o disco ou instale pela página do projeto",
+          "disc-key-needed": "a imagem do disco está criptografada; use uma já decifrada",
+          "pc-not-supported": "este PC não roda o inFAMOUS 2, que pede Windows de 64 bits e placa de vídeo com Vulkan",
+          "network-drive": "a pasta das recompilações está em um disco de rede; escolha uma neste PC",
+          "setup-running": "já há outra instalação do inFAMOUS 2 em andamento",
+          "game-running": "o inFAMOUS 2 está aberto; feche e tente de novo",
+          "script-blocked": "o Windows não permitiu rodar o instalador do projeto"
+        }
+      }
+    ],
+    "file": [
+      "iso",
+      "pkg"
+    ],
+    "folder": [],
+    "program": "work/port/build/Infamous2Recomp.exe"
+  },
+  "tuning": {
+    "file": "settings.ini",
+    "format": "compact",
+    "options": [
+      {
+        "key": "PS3RECOMP_VK_FULLSCREEN",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "0",
+        "choices": [
+          ["0", "janela"], ["1", "tela cheia"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_RENDER_SCALE",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "1.5",
+        "choices": [
+          ["1", "720p"], ["1.5", "1080p"], ["2", "1440p"], ["3", "4K"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_FPS_CAP",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "60",
+        "choices": [
+          ["30", "30"], ["60", "60"], ["72", "72"], ["120", "120"], ["144", "144"], ["0", "sem limite"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_VK_PRESENT",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "mailbox",
+        "choices": [
+          ["fifo", "ligado"], ["mailbox", "rápido"], ["immediate", "desligado"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_UPSCALE_MODE",
+        "label": "Ampliar a imagem",
+        "about": "Desenha menor e amplia: mais quadros, com menos nitidez.",
+        "default": "off",
+        "choices": [
+          ["off", "desligado"], ["quality", "alta"], ["balanced", "equilibrada"], ["performance", "baixa"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_AA",
+        "label": "Suavizar bordas",
+        "about": "Disfarça o serrilhado. É leve, mas embaça um pouco.",
+        "default": "smaa",
+        "choices": [
+          ["off", "desligado"], ["fxaa", "FXAA"], ["smaa", "SMAA"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_ANISO",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "16",
+        "choices": [
+          ["1", "desligada"], ["4", "4x"], ["8", "8x"], ["16", "16x"]
+        ]
+      },
+      {
+        "key": "PS3RECOMP_SHADOW_RES",
+        "label": "Sombras",
+        "about": "Sombras mais nítidas pesam para a placa de vídeo.",
+        "default": "2",
+        "choices": [
+          ["1", "original"], ["2", "altas"], ["4", "muito altas"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

@@ -1,0 +1,70 @@
+{
+  "game": "Banjo-Kazooie",
+  "console": "Nintendo 64",
+  "project": "Banjo: Recompiled",
+  "page": "https://github.com/BanjoRecomp/BanjoRecomp",
+  "proof": "https://www.speedrun.com/bkr",
+  "note": "Já terminado em 100% no próprio port, com vídeo conferido.",
+  "needs": "o jogo em arquivo, na versão americana 1.0",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "-Windows" }
+    ],
+    "program": "BanjoRecompiled.exe"
+  },
+  "tuning": {
+    "file": "BanjoRecompiled/graphics.json",
+    "base": "local",
+    "format": "json",
+    "needs_file": true,
+    "options": [
+      {
+        "key": "wm_option",
+        "label": "Tela cheia",
+        "about": "Ocupa a tela toda ou abre em uma janela.",
+        "default": "\"Windowed\"",
+        "choices": [
+          ["\"Windowed\"", "janela"], ["\"Fullscreen\"", "tela cheia"]
+        ]
+      },
+      {
+        "key": "res_option",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "\"Auto\"",
+        "choices": [
+          ["\"Original\"", "original"], ["\"Original2x\"", "2x"], ["\"Auto\"", "a da tela"]
+        ]
+      },
+      {
+        "key": "ar_option",
+        "label": "Formato da tela",
+        "about": "Escolha o mesmo formato do seu monitor.",
+        "default": "\"Expand\"",
+        "choices": [
+          ["\"Original\"", "original"], ["\"Expand\"", "o do monitor"]
+        ]
+      },
+      {
+        "key": "rr_option",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "\"Display\"",
+        "choices": [
+          ["\"Original\"", "original"], ["\"Display\"", "o do monitor"]
+        ]
+      },
+      {
+        "key": "msaa_option",
+        "label": "Suavizar bordas",
+        "about": "Tira o serrilhado. Pesa mais em resoluções altas.",
+        "default": "\"MSAA2X\"",
+        "choices": [
+          ["\"None\"", "desligado"], ["\"MSAA2X\"", "2x"], ["\"MSAA4X\"", "4x"], ["\"MSAA8X\"", "8x"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

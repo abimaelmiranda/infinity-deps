@@ -1,0 +1,10 @@
+{
+  "name": "Xbox 360",
+  "emulator": "Xenia Canary",
+  "firmware": "none",
+  "origin": {"github": {"repository": "xenia-canary/xenia-canary-releases", "package": "windows", "end": ".zip"}},
+  "program": "xenia_canary",
+  "portable": {"file": "portable.txt"},
+  "args": "--fullscreen=true {}",
+  "games": {"files": ["iso", "xex", "zar"]}
+}

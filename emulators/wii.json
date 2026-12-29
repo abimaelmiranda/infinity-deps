@@ -1,0 +1,10 @@
+{
+  "name": "GameCube e Wii",
+  "emulator": "Dolphin",
+  "firmware": "none",
+  "origin": "dolphin",
+  "program": "dolphin",
+  "portable": {"file": "portable.txt"},
+  "args": "-b -C Dolphin.Display.Fullscreen=True -e {}",
+  "games": {"files": ["iso", "rvz", "wbfs", "gcm", "gcz", "ciso", "wia"]}
+}

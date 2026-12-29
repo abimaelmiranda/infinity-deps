@@ -1,0 +1,134 @@
+{
+  "game": "God of War III",
+  "title": "God of War III Remastered",
+  "console": "PlayStation 4",
+  "project": "SpartanPort",
+  "page": "https://github.com/FelipePrado0/SpartanPort",
+  "proof": "https://github.com/FelipePrado0/SpartanPort/issues/1512",
+  "note": "Um jogador relatou ter ido do começo ao fim sem travar.",
+  "needs": "a cópia da versão remasterizada, do seu PS4, já extraída em uma pasta",
+  "systems": [
+    "windows",
+    "linux"
+  ],
+  "install": {
+    "steps": [
+      {
+        "do": "download",
+        "package": "spartanport-windows"
+      },
+      {
+        "do": "settings",
+        "file": "settings.json",
+        "set": {
+          "game_dir": "{jogo}"
+        }
+      }
+    ],
+    "folder": [
+      "eboot.bin",
+      "sce_module/libc.prx",
+      "sce_module/libSceFios2.prx"
+    ],
+    "program": "SpartanPort.exe",
+    "args": "--play",
+    "launcher": "SpartanPort.exe"
+  },
+  "tuning": {
+    "file": "spartanport.ini",
+    "format": "compact",
+    "options": [
+      {
+        "key": "display_mode",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "windowed",
+        "choices": [
+          ["windowed", "janela"], ["borderless", "sem bordas"], ["fullscreen", "tela cheia"]
+        ]
+      },
+      {
+        "key": "render_resolution",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "native",
+        "choices": [
+          ["native", "original"], ["720p", "720p"], ["900p", "900p"], ["1440p", "1440p"], ["4K", "4K"]
+        ]
+      },
+      {
+        "key": "engine_fps",
+        "label": "Quadros calculados",
+        "about": "Mais quadros deixam o movimento fluido e pesam mais.",
+        "default": "120",
+        "choices": [
+          ["60", "60"], ["100", "100"], ["120", "120"], ["144", "144"], ["240", "240"]
+        ]
+      },
+      {
+        "key": "fps_limit",
+        "label": "Limite de quadros",
+        "about": "Quantas imagens por segundo o jogo pode mostrar.",
+        "default": "0",
+        "choices": [
+          ["0", "sem limite"], ["30", "30"], ["60", "60"], ["120", "120"], ["144", "144"], ["240", "240"]
+        ]
+      },
+      {
+        "key": "vsync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "upscaler",
+        "label": "Ampliar a imagem",
+        "about": "Desenha menor e amplia: mais quadros, com menos nitidez.",
+        "default": "fsr3",
+        "choices": [
+          ["off", "desligado"], ["fsr3", "FSR 3"], ["fsr4", "FSR 4"], ["taa", "TAA"]
+        ]
+      },
+      {
+        "key": "preset",
+        "label": "Qualidade da ampliação",
+        "about": "Quanto menor a qualidade, mais leve fica o jogo.",
+        "default": "1",
+        "choices": [
+          ["0", "nativa"], ["5", "muito alta"], ["1", "alta"], ["2", "equilibrada"], ["3", "baixa"], ["4", "mínima"]
+        ]
+      },
+      {
+        "key": "anti_aliasing",
+        "label": "Suavizar bordas",
+        "about": "Disfarça o serrilhado. É leve, mas embaça um pouco.",
+        "default": "off",
+        "choices": [
+          ["off", "desligado"], ["fxaa", "FXAA"], ["smaa", "SMAA"]
+        ]
+      },
+      {
+        "key": "anisotropy",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "0",
+        "choices": [
+          ["0", "desligada"], ["4", "4x"], ["8", "8x"], ["16", "16x"]
+        ]
+      },
+      {
+        "key": "show_fps",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

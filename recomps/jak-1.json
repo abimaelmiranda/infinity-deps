@@ -1,0 +1,37 @@
+{
+  "game": "Jak and Daxter",
+  "title": "Jak and Daxter: The Precursor Legacy",
+  "console": "PlayStation 2",
+  "project": "OpenGOAL",
+  "page": "https://github.com/open-goal/jak-project",
+  "proof": "https://www.speedrun.com/jak1og",
+  "note": "Completo há anos, segundo o projeto, e já terminado em 100%.",
+  "needs": "a imagem do disco de PS2",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "opengoal-windows" },
+      { "do": "run", "program": "extractor.exe", "args": ["{jogo}", "--extract", "--validate", "--decompile", "--compile", "--game", "jak1"] }
+    ],
+    "file": ["iso"],
+    "program": "gk.exe",
+    "args": "--game jak1 --portable"
+  },
+  "tuning": {
+    "file": "OpenGOAL/jak1/settings/display-settings.json",
+    "format": "json",
+    "needs_file": true,
+    "options": [
+      {
+        "key": "display_mode",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "2",
+        "choices": [
+          ["0", "janela"], ["2", "sem bordas"], ["1", "tela cheia"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

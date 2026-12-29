@@ -1,0 +1,18 @@
+{
+  "game": "Uncharted 2 e 3",
+  "title": "Uncharted: The Nathan Drake Collection",
+  "console": "PlayStation 4",
+  "project": "Uncharted PC",
+  "page": "https://github.com/Supermedo/uncharted_pc",
+  "note": "Há relatos de defeitos que impedem de avançar, principalmente no terceiro.",
+  "needs": "a cópia da coleção Nathan Drake, do seu PS4",
+  "systems": ["windows"],
+  "shares": "uncharted-1",
+  "install": {
+    "steps": [
+      { "do": "download", "package": "uncharted-windows" }
+    ],
+    "program": "Uncharted.exe"
+  },
+  "checked": "2026-12-28"
+}

@@ -1,0 +1,52 @@
+{
+  "game": "Ratchet & Clank",
+  "console": "PlayStation 2",
+  "project": "RAC-RS",
+  "page": "https://github.com/AsobiCodes/rac-rs",
+  "proof": "https://github.com/AsobiCodes/rac-rs/blob/v0.6.0/README.md",
+  "note": "O projeto diz que o jogo todo roda, do início aos créditos.",
+  "needs": "a imagem do disco de PS2",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "rac-rs-0" },
+      { "do": "run", "program": "setup.ps1", "args": ["-Console", "-Iso", "{jogo}", "-NoShortcut", "-NoLauncher"] }
+    ],
+    "file": ["iso"],
+    "program": "build/release/rac-rs.exe"
+  },
+  "tuning": {
+    "file": "build/release/saves/settings.txt",
+    "format": "compact",
+    "options": [
+      {
+        "key": "smooth",
+        "label": "Movimento suave",
+        "about": "Mostra mais quadros do que os 50 do jogo original.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "cam_modern",
+        "label": "Câmera moderna",
+        "about": "Move a câmera como nos jogos de hoje.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "subtitles",
+        "label": "Legendas",
+        "about": "Mostra o texto das falas nas cenas.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

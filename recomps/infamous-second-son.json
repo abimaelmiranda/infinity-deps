@@ -1,0 +1,52 @@
+{
+  "game": "inFAMOUS Second Son",
+  "console": "PlayStation 4",
+  "project": "iss_pc",
+  "page": "https://github.com/HayatoG/iss_pc",
+  "proof": "https://github.com/HayatoG/iss_pc#status",
+  "note": "O projeto diz que foi jogado até o fim, com falhas de imagem conhecidas.",
+  "needs": "a cópia do seu PS4 com a atualização 1.07",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "windows-x86_64" }
+    ],
+    "program": "inFAMOUS Second Son.exe"
+  },
+  "tuning": {
+    "file": "infamous-launcher/settings.json",
+    "base": "roaming",
+    "format": "json",
+    "needs_file": true,
+    "options": [
+      {
+        "key": "display_mode",
+        "label": "Modo de tela",
+        "about": "Sem bordas ocupa a tela toda e troca rápido de programa.",
+        "default": "\"Borderless\"",
+        "choices": [
+          ["\"Windowed\"", "janela"], ["\"Borderless\"", "sem bordas"]
+        ]
+      },
+      {
+        "key": "vsync",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      },
+      {
+        "key": "show_fps",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"], ["true", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

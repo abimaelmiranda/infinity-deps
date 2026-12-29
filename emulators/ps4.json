@@ -1,0 +1,10 @@
+{
+  "name": "PlayStation 4",
+  "emulator": "shadPS4",
+  "firmware": "none",
+  "origin": {"github": {"repository": "shadps4-emu/shadPS4", "package": "win64-sdl", "end": ".zip"}},
+  "program": "shadps4",
+  "portable": {"folder": "user"},
+  "args": "-f true -g {}",
+  "games": {"folder": {"program": "eboot.bin", "info": "sce_sys/param.sfo"}}
+}

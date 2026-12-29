@@ -1,0 +1,90 @@
+{
+  "game": "Bloodborne",
+  "console": "PlayStation 4",
+  "project": "bbport",
+  "page": "https://github.com/deadinside28/bloodborne_pc",
+  "note": "Roda bem, mas o projeto avisa que ninguém confirmou uma campanha inteira.",
+  "needs": "a cópia do seu PS4 com a atualização 1.09",
+  "systems": ["windows", "linux"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "windows-x64" }
+    ],
+    "program": "Bloodborne.exe"
+  },
+  "tuning": {
+    "file": "bbport.ini",
+    "format": "compact",
+    "options": [
+      {
+        "key": "upscaler",
+        "label": "Ampliar a imagem",
+        "about": "Desenha menor e amplia: mais quadros, com menos nitidez.",
+        "default": "fsr4",
+        "choices": [
+          ["off", "desligado"],
+          ["fsr1", "FSR 1"],
+          ["fsr3", "FSR 3"],
+          ["fsr4", "FSR 4"],
+          ["dlss", "DLSS"],
+          ["taa", "TAA"]
+        ]
+      },
+      {
+        "key": "preset",
+        "label": "Qualidade da ampliação",
+        "about": "Quanto menor a qualidade, mais leve fica o jogo.",
+        "default": "4",
+        "choices": [
+          ["0", "nativa"], ["1", "alta"], ["2", "equilibrada"], ["3", "baixa"], ["4", "mínima"]
+        ]
+      },
+      {
+        "key": "anti_aliasing",
+        "label": "Suavizar bordas",
+        "about": "Disfarça o serrilhado. É leve, mas embaça um pouco.",
+        "default": "auto",
+        "choices": [
+          ["auto", "automático"], ["game", "a do jogo"], ["fxaa", "FXAA"], ["smaa", "SMAA"], ["off", "desligado"]
+        ]
+      },
+      {
+        "key": "texture_quality",
+        "label": "Texturas",
+        "about": "Texturas menores ajudam placas com pouca memória.",
+        "default": "auto",
+        "choices": [
+          ["auto", "automático"], ["full", "completas"], ["half", "metade"], ["quarter", "um quarto"]
+        ]
+      },
+      {
+        "key": "effect_motion_blur",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "skip_intro",
+        "label": "Pular a abertura",
+        "about": "Vai direto para o jogo.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "show_fps",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

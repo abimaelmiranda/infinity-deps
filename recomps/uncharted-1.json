@@ -1,0 +1,83 @@
+{
+  "game": "Uncharted 1",
+  "title": "Uncharted: The Nathan Drake Collection",
+  "console": "PlayStation 4",
+  "project": "Uncharted PC",
+  "page": "https://github.com/Supermedo/uncharted_pc",
+  "proof": "https://github.com/Supermedo/uncharted_pc/issues/603",
+  "note": "Jogadores relataram ter terminado o primeiro sem problema sério.",
+  "needs": "a cópia da coleção Nathan Drake, do seu PS4",
+  "systems": ["windows"],
+  "install": {
+    "steps": [
+      { "do": "download", "package": "uncharted-windows" }
+    ],
+    "program": "Uncharted.exe"
+  },
+  "tuning": {
+    "file": "bbport.ini",
+    "format": "compact",
+    "options": [
+      {
+        "key": "output_res",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "1920x1080",
+        "choices": [
+          ["1280x720", "720p"], ["1920x1080", "1080p"], ["2560x1440", "1440p"], ["3840x2160", "4K"]
+        ]
+      },
+      {
+        "key": "upscaler",
+        "label": "Ampliar a imagem",
+        "about": "Desenha menor e amplia: mais quadros, com menos nitidez.",
+        "default": "fsr3",
+        "choices": [
+          ["off", "desligado"],
+          ["fsr3", "FSR 3"],
+          ["fsr4", "FSR 4"],
+          ["dlss", "DLSS"],
+          ["xess", "XeSS"],
+          ["taa", "TAA"]
+        ]
+      },
+      {
+        "key": "preset",
+        "label": "Qualidade da ampliação",
+        "about": "Quanto menor a qualidade, mais leve fica o jogo.",
+        "default": "0",
+        "choices": [
+          ["0", "nativa"], ["1", "alta"], ["2", "equilibrada"], ["3", "baixa"], ["4", "mínima"]
+        ]
+      },
+      {
+        "key": "effect_motion_blur",
+        "label": "Desfoque de movimento",
+        "about": "Borra a imagem quando a câmera se mexe rápido.",
+        "default": "1",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "skip_intro",
+        "label": "Pular a abertura",
+        "about": "Vai direto para o jogo.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      },
+      {
+        "key": "show_fps",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio jogo, no canto da tela.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"], ["1", "ligado"]
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-28"
+}

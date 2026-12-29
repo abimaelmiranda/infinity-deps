@@ -1,0 +1,11 @@
+{
+  "server": "https://github.com/abimaelmiranda/infinity/releases/download/tradutor-enpt-3.0",
+  "vocabulary": {
+    "name": "vocab.enpt.spm",
+    "sha256": "5b2ef32ade5c06aa3503186dc8c73e0ff21374e097a071f04d73f8bb1ab0e052"
+  },
+  "model": {
+    "name": "model.enpt.intgemm.alphas.bin",
+    "sha256": "b6ae4dfe27a5fd5bfaaeb4d84c4297e69c83a329e7eb26ae6ceefafe5ab541c9"
+  }
+}

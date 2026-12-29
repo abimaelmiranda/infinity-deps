@@ -1,0 +1,310 @@
+{
+  "name": "PlayStation 2",
+  "emulator": "PCSX2",
+  "firmware": {"bios": "bios"},
+  "origin": {"github": {"repository": "PCSX2/pcsx2", "package": "windows-x64-Qt", "end": ".7z"}},
+  "program": "pcsx2-qt",
+  "portable": {"file": "portable.txt"},
+  "setup": {
+    "file": "inis/PCSX2.ini",
+    "lines": [
+      "[UI]",
+      "SettingsVersion = 1",
+      "InhibitScreensaver = true",
+      "ConfirmShutdown = false",
+      "HideMouseCursor = true",
+      "SetupWizardIncomplete = false",
+      "",
+      "[InputSources]",
+      "Keyboard = true",
+      "Mouse = true",
+      "SDL = true",
+      "DInput = false",
+      "XInput = false",
+      "SDLControllerEnhancedMode = true",
+      "SDLPS5PlayerLED = true",
+      "",
+      "[Pad1]",
+      "Type = DualShock2",
+      "InvertL = 0",
+      "InvertR = 0",
+      "Deadzone = 0",
+      "AxisScale = 1.33",
+      "LargeMotorScale = 1",
+      "SmallMotorScale = 1",
+      "ButtonDeadzone = 0",
+      "PressureModifier = 0.5",
+      "Up = Keyboard/Up",
+      "Up = SDL-0/DPadUp",
+      "Right = Keyboard/Right",
+      "Right = SDL-0/DPadRight",
+      "Down = Keyboard/Down",
+      "Down = SDL-0/DPadDown",
+      "Left = Keyboard/Left",
+      "Left = SDL-0/DPadLeft",
+      "Triangle = Keyboard/I",
+      "Triangle = SDL-0/FaceNorth",
+      "Circle = Keyboard/L",
+      "Circle = SDL-0/FaceEast",
+      "Cross = Keyboard/K",
+      "Cross = SDL-0/FaceSouth",
+      "Square = Keyboard/J",
+      "Square = SDL-0/FaceWest",
+      "Select = Keyboard/Backspace",
+      "Select = SDL-0/Back",
+      "Start = Keyboard/Return",
+      "Start = SDL-0/Start",
+      "L1 = Keyboard/Q",
+      "L1 = SDL-0/LeftShoulder",
+      "L2 = Keyboard/1",
+      "L2 = SDL-0/+LeftTrigger",
+      "R1 = Keyboard/E",
+      "R1 = SDL-0/RightShoulder",
+      "R2 = Keyboard/3",
+      "R2 = SDL-0/+RightTrigger",
+      "L3 = Keyboard/2",
+      "L3 = SDL-0/LeftStick",
+      "R3 = Keyboard/4",
+      "R3 = SDL-0/RightStick",
+      "LUp = Keyboard/W",
+      "LUp = SDL-0/-LeftY",
+      "LRight = Keyboard/D",
+      "LRight = SDL-0/+LeftX",
+      "LDown = Keyboard/S",
+      "LDown = SDL-0/+LeftY",
+      "LLeft = Keyboard/A",
+      "LLeft = SDL-0/-LeftX",
+      "RUp = Keyboard/T",
+      "RUp = SDL-0/-RightY",
+      "RRight = Keyboard/H",
+      "RRight = SDL-0/+RightX",
+      "RDown = Keyboard/G",
+      "RDown = SDL-0/+RightY",
+      "RLeft = Keyboard/F",
+      "RLeft = SDL-0/-RightX",
+      "LargeMotor = SDL-0/LargeMotor",
+      "SmallMotor = SDL-0/SmallMotor",
+      "",
+      "[Hotkeys]",
+      "ToggleFullscreen = Keyboard/Alt & Keyboard/Return",
+      "CycleAspectRatio = Keyboard/F6",
+      "CycleInterlaceMode = Keyboard/F5",
+      "ToggleMipmapMode = Keyboard/Insert",
+      "GSDumpMultiFrame = Keyboard/Control & Keyboard/Shift & Keyboard/F8",
+      "Screenshot = Keyboard/F8",
+      "GSDumpSingleFrame = Keyboard/Shift & Keyboard/F8",
+      "ToggleSoftwareRendering = Keyboard/F9",
+      "ZoomIn = Keyboard/Control & Keyboard/Plus",
+      "ZoomOut = Keyboard/Control & Keyboard/Minus",
+      "InputRecToggleMode = Keyboard/Shift & Keyboard/R",
+      "LoadStateFromSlot = Keyboard/F3",
+      "SaveStateToSlot = Keyboard/F1",
+      "NextSaveStateSlot = Keyboard/F2",
+      "PreviousSaveStateSlot = Keyboard/Shift & Keyboard/F2",
+      "OpenPauseMenu = Keyboard/Escape",
+      "ToggleFrameLimit = Keyboard/F4",
+      "TogglePause = Keyboard/Space",
+      "ToggleSlowMotion = Keyboard/Shift & Keyboard/Backtab",
+      "ToggleTurbo = Keyboard/Tab",
+      "HoldTurbo = Keyboard/Period"
+    ]
+  },
+  "args": "-batch -fullscreen -- {}",
+  "games": {"files": ["iso", "chd", "cso", "zso"]},
+  "tuning": {
+    "file": "inis/PCSX2.ini",
+    "checked": "v2.8.2",
+    "writes_everything": false,
+    "source": "https://raw.githubusercontent.com/PCSX2/pcsx2/{}/pcsx2/Pcsx2Config.cpp",
+    "options": [
+      {
+        "section": "EmuCore/GS",
+        "key": "upscale_multiplier",
+        "label": "Resolução",
+        "about": "Quanto maior, mais nítido e mais pesado para a placa de vídeo.",
+        "default": "1",
+        "choices": [
+          ["1", "original"],
+          ["2", "720p"],
+          ["3", "1080p"],
+          ["4", "1440p"],
+          ["6", "4K"],
+          ["8", "5K"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "AspectRatio",
+        "label": "Formato da tela",
+        "about": "O automático usa 16:9 só nos jogos que têm correção para isso.",
+        "default": "Auto 4:3/3:2",
+        "choices": [
+          ["Auto 4:3/3:2", "automático"],
+          ["4:3", "4:3"],
+          ["16:9", "16:9"],
+          ["10:7", "10:7"],
+          ["Stretch", "esticado"]
+        ]
+      },
+      {
+        "section": "EmuCore",
+        "key": "EnableWideScreenPatches",
+        "label": "Correções para tela larga",
+        "about": "Mostra mais cenário em 16:9, nos jogos que têm correção.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "EmuCore",
+        "key": "EnableNoInterlacingPatches",
+        "label": "Correções contra tremor",
+        "about": "Tira o entrelaçado da imagem, nos jogos que têm correção.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "filter",
+        "label": "Suavizar texturas",
+        "about": "O modo do PS2 é o mais fiel ao jogo original.",
+        "default": "2",
+        "choices": [
+          ["2", "como no PS2"],
+          ["0", "nunca"],
+          ["1", "sempre"],
+          ["3", "menos em figuras 2D"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "MaxAnisotropy",
+        "label": "Nitidez ao longe",
+        "about": "Deixa o chão e as paredes nítidos a distância. Pesa pouco.",
+        "default": "0",
+        "choices": [
+          ["0", "desligada"],
+          ["2", "2x"],
+          ["4", "4x"],
+          ["8", "8x"],
+          ["16", "16x"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "fxaa",
+        "label": "Suavizar bordas",
+        "about": "Disfarça o serrilhado. É leve, mas embaça um pouco.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "CASMode",
+        "label": "Realçar a imagem",
+        "about": "Aumenta a nitidez depois que a imagem fica pronta.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"],
+          ["1", "ligado"],
+          ["2", "ligado, na resolução da tela"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "TVShader",
+        "label": "Efeito de TV antiga",
+        "about": "Imita a imagem dos televisores de tubo.",
+        "default": "0",
+        "choices": [
+          ["0", "desligado"],
+          ["1", "linhas"],
+          ["5", "tubo"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "VsyncEnable",
+        "label": "Sincronizar com a tela",
+        "about": "Evita cortes na imagem, com um pouco mais de atraso.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "Renderer",
+        "label": "Placa de vídeo",
+        "about": "Troque só se um jogo mostrar defeitos na imagem.",
+        "default": "-1",
+        "choices": [
+          ["-1", "automático"],
+          ["14", "Vulkan"],
+          ["15", "Direct3D 12"],
+          ["3", "Direct3D 11"],
+          ["12", "OpenGL"],
+          ["13", "sem placa, lento"]
+        ]
+      },
+      {
+        "section": "EmuCore/Speedhacks",
+        "key": "EECycleRate",
+        "label": "Processador do PS2",
+        "about": "Mais rápido tira lentidão do próprio jogo, mas pode travar alguns.",
+        "default": "0",
+        "choices": [
+          ["0", "normal"],
+          ["1", "130%"],
+          ["2", "180%"],
+          ["3", "300%"],
+          ["-1", "75%"],
+          ["-2", "60%"],
+          ["-3", "50%"]
+        ]
+      },
+      {
+        "section": "EmuCore/Speedhacks",
+        "key": "vuThread",
+        "label": "Dividir o trabalho",
+        "about": "Acelera em processadores de 4 núcleos ou mais. Trava poucos jogos.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "EmuCore",
+        "key": "EnableFastBoot",
+        "label": "Pular a abertura do console",
+        "about": "Vai direto para o jogo.",
+        "default": "true",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      },
+      {
+        "section": "EmuCore/GS",
+        "key": "OsdShowFPS",
+        "label": "Mostrar os quadros",
+        "about": "Um contador do próprio emulador, no canto da tela.",
+        "default": "false",
+        "choices": [
+          ["false", "desligado"],
+          ["true", "ligado"]
+        ]
+      }
+    ]
+  }
+}
